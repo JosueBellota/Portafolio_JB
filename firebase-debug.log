@@ -1,0 +1,18 @@
+[debug] [2026-12-07T13:01:22.936Z] ----------------------------------------------------------------------
+[debug] [2026-12-07T13:01:22.938Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\josue\Documents\GitHub\Portafolio_JB\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-12-07T13:01:22.938Z] CLI Version:   11.21.0
+[debug] [2026-12-07T13:01:22.939Z] Platform:      win32
+[debug] [2026-12-07T13:01:22.939Z] Node Version:  v24.13.0
+[debug] [2026-12-07T13:01:22.939Z] Time:          Mon Dec 07 2026 14:01:22 GMT+0100 (Central European Standard Time)
+[debug] [2026-12-07T13:01:22.939Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-07T13:01:23.011Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/undefined [none]
+[debug] [2026-12-07T13:01:23.461Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/undefined 403
+[debug] [2026-12-07T13:01:23.462Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/undefined {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-12-07T13:01:23.462Z] HTTP Error: 403, The caller does not have permission
+[debug] [2026-12-07T13:01:23.583Z] FirebaseError: HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\josue\Documents\GitHub\Portafolio_JB\node_modules\firebase-tools\lib\responseToError.js:49:12)
+    at RetryOperation._fn (C:\Users\josue\Documents\GitHub\Portafolio_JB\node_modules\firebase-tools\lib\apiv2.js:288:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[error] 
+[error] Error: Failed to get Firebase project undefined. Please make sure the project exists and your account has permission to access it.

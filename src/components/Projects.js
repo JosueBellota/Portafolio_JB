@@ -15,6 +15,8 @@ import project13 from "../img/linkedin-clone.jpg"
 import project14 from "../img/proyectobiometria.jpg"
 import project15 from "../img/huertosverticales.jpg"
 import projectKastalia from "../img/Kastalia.jpg"
+import projectTpellicer from "../img/tpellicer.png"
+import projectAirport1 from "../img/airport-passenger-bot1.png"
 
 function Projects() {
   const { language } = useContext(LanguageContext);
@@ -56,6 +58,30 @@ function Projects() {
       image: projectKastalia,
       liveDemo: "https://josuebellotaichaso.itch.io/kastalia",
       github: "https://github.com/JosueBellota/Kastalia-Proyecto-Videojuegos-UPV"
+    },
+    {
+      title: t.tpellicer.title,
+      description: t.tpellicer.description,
+      stack: ["Web", "HTML/CSS", "JavaScript"],
+      image: projectTpellicer,
+      liveDemo: "https://tpellicer.com/",
+      github: "https://github.com/JosueBellota"
+    },
+    {
+      title: t.airport.title,
+      description: language === 'es' ? (
+        <>
+          Robot guía autónomo para entornos aeroportuarios desarrollado sobre ROS 2 Jazzy Jalisco y simulado en Gazebo. Combina navegación autónoma (Nav2 con waypoints y rutas), evasión de obstáculos mediante LiDAR, visión artificial para detección y seguimiento de personas, reconocimiento de gestos para llamar al robot y una interfaz web de control conectada vía Rosbridge y un servidor de visión en Flask.
+        </>
+      ) : (
+        <>
+          Autonomous guide robot for airport environments developed on ROS 2 Jazzy Jalisco and simulated in Gazebo. Combines autonomous navigation (Nav2 with waypoints and routes), obstacle avoidance via LiDAR, computer vision for person detection and tracking, gesture recognition to call the robot, and a web control interface connected via Rosbridge and a vision server in Flask.
+        </>
+      ),
+      stack: ["ROS 2 Jazzy", "Gazebo Sim", "Python", "C++", "OpenCV", "Flask", "Node.js", "HTML/CSS/JavaScript", "Linux (Ubuntu 24.04)"],
+      image: projectAirport1,
+      liveDemo: "https://youtube.com/playlist?list=PLIC44txUfk1I&si=VrXlV4byupKZ5t0A",
+      github: "https://github.com/JosueBellota/airport-passenger-bot"
     },
     {
       title: t.amazon.title,

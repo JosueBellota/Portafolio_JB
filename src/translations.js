@@ -26,6 +26,14 @@ export const translations = {
          title: "Kastalia - Dungeon Crawler",
          description: "Videojuego de acción y aventura desarrollado en Unity 6. Enfrenta enemigos en mazmorras con un sistema de combate dinámico, IA inteligente y efectos visuales avanzados (URP, VFX Graph)."
       },
+      tpellicer: {
+        title: "Tomás Pellicer — Sitio Web Oficial de Autor",
+        description: "Sitio web editorial y catálogo literario para el autor Tomás Pellicer. Incluye catálogo de obras propias y de otros autores, descargas gratuitas, enlaces de compra, reseñas de prensa y testimonios de lectores."
+      },
+      airport: {
+        title: "Airport Passenger Bot",
+        description: "Robot guía autónomo para entornos aeroportuarios desarrollado sobre ROS 2 Jazzy Jalisco y simulado en Gazebo. Combina navegación autónoma (Nav2 con waypoints y rutas), evasión de obstáculos mediante LiDAR, visión artificial para detección y seguimiento de personas, reconocimiento de gestos para llamar al robot y una interfaz web de control conectada vía Rosbridge y un servidor de visión en Flask."
+      },
       amazon: {
         title: "Amazon-Clone",
         description: "El proyecto Amazon-Clone es un proyecto de desarrollo de sitios web que tiene como objetivo crear una plataforma de comercio electrónico similar a Amazon. El sitio web permitirá a los clientes navegar y comprar una variedad de productos en línea."
@@ -83,6 +91,14 @@ export const translations = {
       kastalia: {
          title: "Kastalia - Dungeon Crawler",
          description: "Action-adventure game developed in Unity 6. Face enemies in dungeons with a dynamic combat system, intelligent AI, and advanced visual effects (URP, VFX Graph)."
+      },
+      tpellicer: {
+        title: "Tomás Pellicer — Official Author Website",
+        description: "Editorial website and literary catalog for author Tomás Pellicer. Includes catalog of own works and other authors, free downloads, purchase links, press reviews, and reader testimonials."
+      },
+      airport: {
+        title: "Airport Passenger Bot",
+        description: "Autonomous guide robot for airport environments developed on ROS 2 Jazzy Jalisco and simulated in Gazebo. Combines autonomous navigation (Nav2 with waypoints and routes), obstacle avoidance via LiDAR, computer vision for person detection and tracking, gesture recognition to call the robot, and a web control interface connected via Rosbridge and a vision server in Flask."
       },
       amazon: {
         title: "Amazon-Clone",
