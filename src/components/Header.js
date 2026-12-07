@@ -31,10 +31,10 @@ function Header() {
             <a href="/" className='header__link'>{t.home}</a>
           </div>
           <div className='header__option'>
-            <a href="#about" className='header__link'>{t.about}</a>
+            <a href="#projects" className='header__link'>{t.projects}</a>
           </div>
           <div className='header__option'>
-            <a href="#projects" className='header__link'>{t.projects}</a>
+            <a href="#about" className='header__link'>{t.about}</a>
           </div>
           <div className='header__option'>
             <a href="#contacto" className='header__link'>{t.contact}</a>

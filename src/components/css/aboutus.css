@@ -5,7 +5,7 @@
   position: relative;
   min-height: 100vh;
   height: auto;
-  background: #000;
+  background: none;
   width: 100%;
   scroll-margin-top: 80px;
   padding-bottom: 50px;
@@ -22,7 +22,7 @@
   text-align: center;
   padding-top: 5%;
   margin-bottom: 5%;
-  background-color: #000;
+  background-color: none;
   border-bottom: 2px solid #fff;
   width: 40%;
 }
@@ -37,7 +37,7 @@
   align-items: center;
   width: 80%;
   color: #fff;
-  background-color: #000;
+  background-color: none;
   margin: 0 auto;
   padding-bottom: 30px;
 }
@@ -179,7 +179,6 @@
       align-items: center;
       width: 80%;
       color: #fff;
-      background-color: #000;
       margin: 0 auto;
     }
     .about-info{
