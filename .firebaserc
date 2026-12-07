@@ -1,7 +1,7 @@
 {
   "projects": {
-    "default": "josue-bellota",
-    "josuebellota": "josuebellota-acba5",
+    "default": "josuebellotaichaso",
+    "josuebellota": "josue-bellota",
     "josuebellotaichaso": "josuebellotaichaso"
   },
   "targets": {},
